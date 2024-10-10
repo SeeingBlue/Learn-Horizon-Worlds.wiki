@@ -1,4 +1,4 @@
-Meta Horizon Worlds is a metaverse platform where individuals can create, share and explore new experiences designed and created by [[creators|Creator]]. Anyone can become a creator which means the possibilities are endless. The below sections offer an Indepth look at the Horizon engine and its capabilities from a beginner creator all the way to an advanced creator. Join us on your learning adventure to bring new and exciting worlds to life!
+Meta's Horizon Worlds is a VR/Mobile & Desktop platform where individuals can create, share, and explore new experiences developed by  [[creators|Creator]] like you! Anyone can become a creator which means the possibilities are endless. The sections below offer an in-depth look at the Horizon engine and its capabilities, from beginner to advanced creators. Join us on your learning adventure to bring new and exciting worlds to life!
 
 
 <table align="center">
