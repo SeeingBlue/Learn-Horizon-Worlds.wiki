@@ -1,9 +1,13 @@
-If you have already dabbled in Meta Horizon Worlds content creation and are familiar with the essential tools, you're in the right place. If not, please check out [[I'm completely new to Horizon]].
+You've explored Horizon Worlds and are familiar with navigating the menu and worlds, if not, [[start here|I'm completely new to Horizon]]. Now you're ready to create your first world. Below is a series of modules designed to be completed in order.
 
 ## Modules
 
-* [[Using primitive objects|Primitive Objects]]
-* [[Using gizmos|Gizmos]]
-* [[Using the asset library|Asset Library]]
-* [[Creating your own Assets|Personal Asset Library]]
-* [[World building best practices|Best Practices]]
+* Creating a New World
+* Navigating Build & Preview Mode
+* Build Menu
+* Shapes
+* Radial Menu
+* Property Panels
+* Grouping
+* Gizmos
+* Scripting
