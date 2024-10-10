@@ -7,10 +7,8 @@ Meta Horizon Worlds is a metaverse platform where individuals can create, share 
 <th>[[I want to build my own world]].</th>
 </tr>
 <tr>
-<td>We'll show you the ropes.  
-</td>
-<td>You came to the right place!  
-</td>
+<td>We'll show you the ropes.</td>
+<td>You came to the right place!</td>
 </tr>
 <tr>
 <th>[[I want to make my worlds better]].</th>
