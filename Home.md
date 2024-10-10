@@ -1,5 +1,3 @@
-# Welcome to the Learn-Horizon-Worlds wiki!
-
 <table align="center">
 <tr>
 <th>[[I'm completely new to Horizon]].</th>
