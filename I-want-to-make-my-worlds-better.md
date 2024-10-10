@@ -1,4 +1,4 @@
-You've explored Horizon Worlds and are familiar with navigating the menu and worlds, if not, [[start here|I'm completely new to Horizon]]. Now you're ready to create your first world. Below is a series of modules designed to be completed in order.
+You're comfortable with navigating the creative spaces within Meta's Horizon Worlds and want to get into nitty-gritty details. Below is a collection of modules that we believe will help you on your journey to creating that awesome world you've been thinking about.
 
 ## Modules
 
