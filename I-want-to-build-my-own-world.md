@@ -11,3 +11,4 @@ You've explored Horizon Worlds and are familiar with navigating the menu and wor
 * Grouping
 * Gizmos
 * Scripting
+* MHCP
