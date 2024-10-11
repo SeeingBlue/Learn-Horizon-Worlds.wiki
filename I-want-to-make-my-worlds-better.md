@@ -9,3 +9,4 @@ You're comfortable with navigating the creative spaces within Meta's Horizon Wor
 * Quest
 * Asset Spawning
 * Publishing, Before & After
+* MHCP
