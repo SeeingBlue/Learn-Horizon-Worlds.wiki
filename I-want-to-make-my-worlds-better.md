@@ -2,11 +2,11 @@ You're comfortable with navigating the creative spaces within Meta's Horizon Wor
 
 ## Topics
 
-* Codeblocks In-detail
-* Using List
-* Leaderboards
-* Variable Groups(PPV)
-* Quest
-* Asset Spawning
-* Publishing, Before & After
-* MHCP
+* [[Codeblocks In-detail]]
+* [[Using List]]
+* [[Leaderboards]]
+* [[Variable Groups(PPV)]]
+* [[Quest]]
+* [[Asset Spawning]]
+* [[Publishing, Before & After]]
+* [[MHCP]]
