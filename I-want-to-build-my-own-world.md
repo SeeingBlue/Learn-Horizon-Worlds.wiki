@@ -3,11 +3,11 @@ You've explored Horizon Worlds and are familiar with navigating the menu and wor
 ## Topics
 
 * [[Creating a New World]]
-* Navigating Build & Preview Mode
-* Build Menu
-* Shapes
-* Radial Menu
-* Property Panels
-* Grouping
-* Gizmos
-* Scripting
+* [[Navigating Build & Preview Mode]]
+* [[Build Menu]]
+* [[Shapes]]
+* [[Radial Menu]]
+* [[Property Panels]]
+* [[Grouping]]
+* [[Gizmos]]
+* [[Scripting]]
