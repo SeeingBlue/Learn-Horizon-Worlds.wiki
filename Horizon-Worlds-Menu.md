@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/worlds.PNG" alt="drawing" height="200" width="400"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/worlds.PNG" alt="drawing" height="400" width="800"/>
