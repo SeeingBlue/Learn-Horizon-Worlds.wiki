@@ -1,1 +1,17 @@
 <img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/worlds.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/settings.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/settings2.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/settings3.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/settings4.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/settings5.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/search.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/saved.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/quest.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/people.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/notifications.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/media.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/invenotry.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/create.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/create2.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/create3.PNG" alt="drawing" height="400" width="800"/>
+<img src="https://raw.githubusercontent.com/SeeingBlue/Learn-Horizon-Worlds/refs/heads/main/camera.PNG" alt="drawing" height="400" width="306"/>
